@@ -17,7 +17,7 @@ public final class Calculator {
         return a - b;
     }
 
-    /** Хоёр тооны үржвэр. */
+    /** Хоёр тооны үржвэр (int overflow-г шалгахгүй, add, subtract-тай ижил). */
     public int multiply(int a, int b) {
         return a * b;
     }
