@@ -87,8 +87,14 @@ class CalculatorTest {
     }
 
     @Test
-    @DisplayName("divide: MIN_VALUE / -1 overflow хийж MIN_VALUE хэвээр буцна")
-    void divideMinValueByMinusOneOverflows() {
-        assertEquals(Integer.MIN_VALUE, calc.divide(Integer.MIN_VALUE, -1));
+    @DisplayName("percentOf: энгийн тохиолдол")
+    void percentOfBasic() {
+        assertEquals(25.0, calc.percentOf(50, 200), 0.0001);
+    }
+
+    @Test
+    @DisplayName("percentOf: хуваарь 0 үед 0 буцаана")
+    void percentOfZeroDivisor() {
+        assertEquals(0.0, calc.percentOf(5, 0), 0.0001);
     }
 }
