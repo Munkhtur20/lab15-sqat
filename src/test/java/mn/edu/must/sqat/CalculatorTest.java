@@ -85,4 +85,10 @@ class CalculatorTest {
                 assertThrows(IllegalArgumentException.class, () -> calc.divide(10, 0));
         assertEquals("0-д хуваах боломжгүй", ex.getMessage());
     }
+
+    @Test
+    @DisplayName("divide: MIN_VALUE / -1 overflow хийж MIN_VALUE хэвээр буцна")
+    void divideMinValueByMinusOneOverflows() {
+        assertEquals(Integer.MIN_VALUE, calc.divide(Integer.MIN_VALUE, -1));
+    }
 }
